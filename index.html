@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PerfecTick</title>
+<meta name="description" content="PerfecTick — 곧 만나요.">
+<style>
+  :root {
+    --bg: #0b0d10;
+    --text: #f2f4f7;
+    --muted: #8a94a3;
+    --accent: #2ec5e6;
+    --line: #1d2229;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { height: 100%; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 48px 24px;
+  }
+  .mark {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--accent);
+    margin-bottom: 28px;
+    animation: tick 1s steps(1) infinite;
+  }
+  @keyframes tick {
+    0%   { opacity: 1; }
+    50%  { opacity: 0.35; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .mark { animation: none; }
+  }
+  h1 {
+    font-size: clamp(44px, 9vw, 88px);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1;
+  }
+  h1 span { color: var(--accent); }
+  .soon {
+    margin-top: 22px;
+    font-size: clamp(17px, 2.4vw, 21px);
+    color: var(--muted);
+    letter-spacing: 0.01em;
+  }
+  .contact {
+    margin-top: 40px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .contact a {
+    color: var(--text);
+    text-decoration: none;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 2px;
+  }
+  .contact a:hover { border-color: var(--accent); }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 22px 24px 28px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--text); }
+</style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true"></div>
+    <h1>Perfec<span>T</span>ick</h1>
+    <p class="soon">곧 만나요 · Coming soon</p>
+    <p class="contact">문의 <a href="mailto:perfectickapp@gmail.com">perfectickapp@gmail.com</a></p>
+  </main>
+  <footer>
+    <span>© 2026 PerfecTick</span>
+    <a href="privacy.html">개인정보처리방침</a>
+  </footer>
+</body>
+</html>
